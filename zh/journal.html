@@ -8,7 +8,7 @@
 <link rel="alternate" hreflang="en" href="../journal.html">
 </head>
 <body>
-<div class="sd-root zh">
+<div class="sd-root zh no-exp">
 <style>.sd-root *, .sd-root *::before, .sd-root *::after{box-sizing:border-box;margin:0;padding:0}
 .sd-root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;scroll-behavior:smooth}
 .sd-root{
@@ -372,6 +372,9 @@
 .jend-ig:hover{color:var(--ink);border-bottom-color:var(--clay)}
 .jend-ig .ar{font-size:12px;letter-spacing:0}
 .sd-root.zh .jend-ig{letter-spacing:.12em}
+
+/* Experiences hidden until Sara sends the content. Remove "no-exp" from <div class="sd-root"> to bring back the section and its nav link. */
+.sd-root.no-exp .exp,.sd-root.no-exp a[href$="#experiences"]{display:none}
 </style>
 
 <div class="jbar"><div class="wrap in">

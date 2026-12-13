@@ -8,7 +8,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="zh/index.html">
 </head>
 <body>
-<div class="sd-root">
+<div class="sd-root no-exp">
 <style>.sd-root *, .sd-root *::before, .sd-root *::after{box-sizing:border-box;margin:0;padding:0}
 .sd-root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;scroll-behavior:smooth}
 .sd-root{
@@ -313,6 +313,9 @@
 .sd-root .cta .btn-quiet{margin-top:20px}
 .sd-root.zh .btn-quiet{letter-spacing:.12em}
 @media (max-width:860px){ .sd-root .btn-quiet{font-size:8.5px;letter-spacing:.18em} .sd-root.zh .btn-quiet{letter-spacing:.08em} }
+
+/* Experiences hidden until Sara sends the content. Remove "no-exp" from <div class="sd-root"> to bring back the section and its nav link. */
+.sd-root.no-exp .exp,.sd-root.no-exp a[href$="#experiences"]{display:none}
 </style>
 
 <section class="hero">

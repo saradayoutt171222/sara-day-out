@@ -8,7 +8,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="zh/aswan.html">
 </head>
 <body>
-<div class="sd-root">
+<div class="sd-root no-exp">
 <style>.sd-root *, .sd-root *::before, .sd-root *::after{box-sizing:border-box;margin:0;padding:0}
 .sd-root{--ink:#2E2A24;--ink2:#4E473E;--sand:#F1E9DC;--sand2:#DCC9B2;--cream:#F7F1E6;
 --clay:#5D3133;--clay2:#7A4A4C;--olive:#5C573D;--olive-l:#6E6A4E;--sandm:#C9B69E;
@@ -205,6 +205,9 @@ font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
   .sd-root .mnav-panel .mlang{display:flex;gap:14px;margin-top:16px;font-size:10px;letter-spacing:.2em;color:rgba(247,241,230,.75)}
   .sd-root .mnav-panel .mlang a{border:0;padding:0;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.2em}
 }
+
+/* Experiences hidden until Sara sends the content. Remove "no-exp" from <div class="sd-root"> to bring back the section and its nav link. */
+.sd-root.no-exp .exp,.sd-root.no-exp a[href$="#experiences"]{display:none}
 </style>
 
 <div class="topbar"><div class="wrap"><a class="wordmark" href="index.html">SARA DAY OUT</a><input type="checkbox" id="mnav" class="mnav-cb"><nav class="snav"><a href="index.html">Home</a><a href="index.html#about">About Sara</a><a href="index.html#destinations">Destinations</a><a href="index.html#experiences">Experiences</a><a href="journal.html">Travel Journal</a><a href="index.html#contact">Contact</a></nav><label for="mnav" class="mnav-btn">Menu</label><div class="tnav"><span class="lang"><a class="on" href="aswan.html" data-lang="en">EN</a><span>&middot;</span><a href="zh/aswan.html" data-lang="zh">&#20013;&#25991;</a></span></div><div class="mnav-panel"><label for="mnav" class="mclose">Close</label><a href="index.html">Home</a><a href="index.html#about">About Sara</a><a href="index.html#destinations">Destinations</a><a href="index.html#experiences">Experiences</a><a href="journal.html">Travel Journal</a><a href="index.html#contact">Contact</a><div class="mlang"><a href="aswan.html">EN</a><span>/</span><a href="zh/aswan.html">中文</a></div></div></div></div>
