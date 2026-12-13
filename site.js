@@ -1,5 +1,5 @@
 (function () {
-  var CSS = ".sd-sound{position:absolute;right:10px;bottom:10px;z-index:6;display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 10px;border:1px solid rgba(246,242,234,.38);border-radius:999px;background:rgba(41,40,32,.66);color:#F4F0E8;font:500 9px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .18s,border-color .18s}"
+  var CSS = ".sd-sound{position:absolute;right:10px;top:10px;z-index:6;display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 10px;border:1px solid rgba(246,242,234,.38);border-radius:999px;background:rgba(41,40,32,.66);color:#F4F0E8;font:500 9px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .18s,border-color .18s}"
     + ".sd-sound:hover{background:rgba(41,40,32,.85)}"
     + ".sd-sound.is-on{background:#A66D4F;border-color:#A66D4F;color:#FBF7F1}"
     + ".sd-sound svg{width:12px;height:12px;display:block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}"
@@ -19,11 +19,14 @@
 
     var vids = Array.prototype.slice.call(root.querySelectorAll('video'));
     var made = [];
+    var ZH = (document.documentElement.lang || '').toLowerCase().indexOf('zh') === 0;
     function paint(v, b) {
       var on = !v.muted;
-      b.innerHTML = (on ? ON : OFF) + '<span class="lbl">' + (on ? 'Sound on' : 'Sound') + '</span>';
+      var lbl = ZH ? (on ? '\u58f0\u97f3\u5df2\u5f00' : '\u58f0\u97f3') : (on ? 'Sound on' : 'Sound');
+      var aria = ZH ? (on ? '\u5173\u95ed\u58f0\u97f3' : '\u6253\u5f00\u58f0\u97f3') : (on ? 'Mute sound' : 'Play with sound');
+      b.innerHTML = (on ? ON : OFF) + '<span class="lbl">' + lbl + '</span>';
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      b.setAttribute('aria-label', on ? 'Mute sound' : 'Play with sound');
+      b.setAttribute('aria-label', aria);
       b.classList.toggle('is-on', on);
     }
     vids.forEach(function (el) {
@@ -34,6 +37,7 @@
       kick();
       setTimeout(function () { if (el.paused && el.muted) kick(); }, 300);
       setTimeout(function () { if (el.paused && el.muted) kick(); }, 1200);
+      if (!el.hasAttribute('data-audio')) return;
       var parent = el.parentElement;
       if (!parent) return;
       if (getComputedStyle(parent).position === 'static') parent.style.position = 'relative';
@@ -42,9 +46,7 @@
       btn.className = 'sd-sound';
       paint(el, btn);
       function place() {
-        var pr = parent.getBoundingClientRect();
-        var vr = el.getBoundingClientRect();
-        btn.style.bottom = Math.max(8, Math.round(pr.bottom - vr.bottom) + 10) + 'px';
+        btn.style.top = '10px';
         btn.classList.toggle('is-compact', el.clientWidth < 480);
       }
       place();
