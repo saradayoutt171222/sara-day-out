@@ -6,6 +6,13 @@
 <title>Sara Day Out</title>
 <meta name="description" content="带你真正走进埃及，而不只是照片里的埃及。">
 <link rel="alternate" hreflang="en" href="../index.html">
+<style id="cta-actions-css">
+.sd-root .cta-actions{display:flex;flex-direction:column;align-items:center;margin-top:30px}
+.sd-root .cta-actions .btn{margin-top:0}
+.sd-root .cta-actions .btn-quiet{display:inline-block;margin-top:18px;max-width:100%;text-align:center;line-height:1.75;white-space:normal}
+.sd-root .cta-actions .btn-quiet .ar{margin-left:9px;font-size:13px;letter-spacing:0}
+@media(max-width:640px){.sd-root .cta-actions{margin-top:24px}.sd-root .cta-actions .btn-quiet{margin-top:16px;max-width:290px}}
+</style>
 </head>
 <body>
 <div class="sd-root zh">
@@ -304,7 +311,16 @@
 .sd-root footer{padding:60px 0 30px}
 .sd-root .foot-grid{grid-template-columns:1fr;gap:36px}
 .sd-root .foot-bottom{margin-top:44px;display:block;line-height:2.2}
-}</style>
+}
+.sd-root .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px 30px;margin-top:34px}
+.sd-root .hero-actions .btn{margin-top:0}
+.sd-root .btn-quiet{display:inline-flex;align-items:center;gap:12px;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;font-weight:400;color:rgba(251,246,236,.8);padding:6px 0 5px;border-bottom:1px solid rgba(251,246,236,.34);transition:color .3s,border-color .3s}
+.sd-root .btn-quiet:hover{color:var(--cream);border-bottom-color:rgba(251,246,236,.85)}
+.sd-root .btn-quiet .ar{font-size:13px;letter-spacing:0}
+.sd-root .cta .btn-quiet{margin-top:20px}
+.sd-root.zh .btn-quiet{letter-spacing:.12em}
+@media (max-width:860px){ .sd-root .btn-quiet{font-size:8.5px;letter-spacing:.18em} .sd-root.zh .btn-quiet{letter-spacing:.08em} }
+</style>
 
 <section class="hero">
   <div class="bg"><picture>
@@ -325,7 +341,7 @@
       <p class="eyebrow">开罗 · 埃及</p>
       <h1><span>Sara</span><span>Day Out</span></h1>
       <p class="lede">带你真正走进埃及，而不只是照片里的埃及。</p>
-      <a class="btn" href="https://wa.me/201273584138">WhatsApp 联系我 <span class="ar">→</span></a>
+      <div class="hero-actions"><a class="btn" href="https://wa.me/201273584138">WhatsApp 联系我 <span class="ar">&#8594;</span></a><a class="btn-quiet" href="https://www.instagram.com/saradayoutt/" rel="noopener">往期行程与私信：Instagram <span class="ar">&#8594;</span></a></div>
     </div>
   </div></div>
   <div class="hero-foot"><div class="wrap"><div class="facts"><div class="fact"><h4>导游</h4><p>中文 · 英文 · 阿拉伯语</p></div><div class="fact"><h4>行程</h4><p>一日游、多日行程，还有介于两者之间的。</p></div><div class="fact"><h4>常驻</h4><p>埃及 · 开罗</p></div></div></div></div>
@@ -439,7 +455,7 @@
     <div class="v-head">
       <div><p class="eyebrow">影像</p><h2 class="section">一分钟，过完一天</h2></div>
       <div class="v-right"><p class="v-sub">我带你去的那些地方，真实的样子。</p>
-        <a class="v-link" href="https://instagram.com/saradayoutt">在 Instagram 看 <span class="ar">→</span></a></div>
+        <a class="v-link" href="https://www.instagram.com/saradayoutt/">在 Instagram 看 <span class="ar">→</span></a></div>
     </div>
     <div class="v-still"><img src="../assets/home/hero-a.jpg" alt="">
       <div class="play"><i></i></div>
@@ -483,7 +499,7 @@
     <p class="eyebrow">开始计划</p>
     <h2>想去哪里？</h2>
     <p>把日期和想去的地方发给我，我会回你一份行程和报价。</p>
-    <a class="btn btn-solid" href="https://wa.me/201273584138">WhatsApp 联系我 <span class="ar">→</span></a>
+    <div class="cta-actions"><a class="btn btn-solid" href="https://wa.me/201273584138">WhatsApp 联系我 <span class="ar">→</span></a><a class="btn-quiet" href="https://www.instagram.com/saradayoutt/" rel="noopener">往期行程都在 Instagram &middot; 也可以在那里留言 <span class="ar">&#8594;</span></a></div>
     <p class="c-note">一般一天内回复 · 开罗时间</p>
   </div>
 </section>
@@ -491,7 +507,7 @@
 <footer><div class="wrap">
   <div class="foot-grid">
     <div><p class="wordmark">Sara Day Out</p><p class="f-tag">埃及旅行 · 文化讲述</p></div>
-    <div><p class="f-h">联系</p><a class="f-link" href="https://wa.me/201273584138">WhatsApp</a><a class="f-link" href="https://instagram.com/saradayoutt">Instagram</a></div>
+    <div><p class="f-h">联系</p><a class="f-link" href="https://wa.me/201273584138">WhatsApp</a><a class="f-link" href="https://www.instagram.com/saradayoutt/">Instagram</a></div>
     <div><p class="f-h">语言</p><div class="lang"><a href="../index.html" data-lang="en" class="">EN</a><span class="sep">/</span><a href="index.html" data-lang="zh" class="on">中文</a></div></div>
   </div>
   <div class="foot-bottom"><span>© 2026 Sara Day Out · 开罗</span><span>@saradayoutt</span></div>
